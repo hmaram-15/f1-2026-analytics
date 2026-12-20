@@ -881,14 +881,14 @@
       <div class="hero-bg-num" aria-hidden="true">2026</div>
       <div class="hero-label">2026 FIA Formula One World Championship</div>
       <h1 class="hero-title">Formula&nbsp;1<br>World&nbsp;Championship</h1>
-      <p class="hero-sub" id="heroSub"><strong>Round 8 of 22</strong> &nbsp;·&nbsp; Austrian Grand Prix &nbsp;·&nbsp; Jun 26–28, 2026</p>
+      <p class="hero-sub" id="heroSub"><strong>Round 23 of 23</strong> &nbsp;·&nbsp; Season Complete</p>
       <div class="hero-pills">
-        <div class="pill" id="heroPillComplete"><div class="pill-dot"></div><span id="heroPillCompleteText">3 Races Complete</span></div>
-        <div class="pill" id="heroPillNext"><div class="pill-dot pill-dot--green pill-dot--pulse"></div><span id="heroPillNextText">Next: Miami Sprint Weekend</span></div>
+        <div class="pill" id="heroPillComplete"><div class="pill-dot"></div><span id="heroPillCompleteText">23 Races Complete</span></div>
+        <div class="pill" id="heroPillNext"><div class="pill-dot pill-dot--green pill-dot--pulse"></div><span id="heroPillNextText"></span></div>
       </div>
       <div id="heroCountdown" class="hero-countdown"></div>
       <div class="hero-progress">
-        <div class="hero-progress-label"><span>Season Progress</span><span id="heroProgressCount">3 / 22</span></div>
+        <div class="hero-progress-label"><span>Season Progress</span><span id="heroProgressCount">23 / 23</span></div>
         <div class="hero-progress-track"><div class="hero-progress-fill" id="heroProgressFill"></div></div>
       </div>
     </div>
@@ -896,11 +896,11 @@
     <div class="map-container">
       <div id="f1map"></div>
       <div class="map-badge">
-        <div class="badge-live"><div class="live-dot"></div>Live · 2026 Calendar</div>
+        <div class="badge-live" id="mapBadge"><div class="live-dot"></div>Live · 2026 Calendar</div>
       </div>
       <div class="map-scroll-hint" id="mapScrollHint">Click map to zoom</div>
       <div class="circuit-card" id="circuitCard">
-        <div class="circuit-card-round" id="cardRound">2026 Season · 22 Rounds</div>
+        <div class="circuit-card-round" id="cardRound">2026 Season · 23 Rounds</div>
         <div class="circuit-card-name" id="cardName">Click a pin</div>
         <div class="circuit-card-info" id="cardInfo"></div>
         <div class="circuit-card-info" id="cardBadges" style="margin-top:6px;display:flex;gap:8px;flex-wrap:wrap;min-height:18px;"></div>
@@ -911,7 +911,7 @@
     <div class="map-legend">
       <div class="legend-item">🏆&nbsp; Completed</div>
       <div class="legend-item">🏎️&nbsp; Active / Race Weekend</div>
-      <div class="legend-item">📍&nbsp; Next Race</div>
+      <div class="legend-item" id="legendNext">📍&nbsp; Next Race</div>
       <div class="legend-item">🏁&nbsp; Upcoming</div>
     </div>
   </div>
@@ -994,35 +994,39 @@
         </div>
         <div class="race-card upcoming" data-race="15">
           <div class="race-flag">🇦🇿</div><div class="race-rnd">R15</div>
-          <div class="race-name">Azerbaijan</div><div class="race-date">Sep 25–27</div>
+          <div class="race-name">Azerbaijan</div><div class="race-date">Sep 24–26</div>
         </div>
         <div class="race-card upcoming" data-race="16">
-          <div class="race-flag">🇸🇬</div><div class="race-rnd">R16</div>
+          <div class="race-flag">🇲🇾</div><div class="race-rnd">R16</div>
+          <div class="race-name">Malaysia</div><div class="race-date">Oct 2–4</div>
+        </div>
+        <div class="race-card upcoming" data-race="17">
+          <div class="race-flag">🇸🇬</div><div class="race-rnd">R17</div>
           <div class="race-name">Singapore</div><div class="race-date">Oct 9–11</div>
           <div class="race-badges"><span class="badge-sprint">Sprint</span></div>
         </div>
-        <div class="race-card upcoming" data-race="17">
-          <div class="race-flag">🇺🇸</div><div class="race-rnd">R17</div>
+        <div class="race-card upcoming" data-race="18">
+          <div class="race-flag">🇺🇸</div><div class="race-rnd">R18</div>
           <div class="race-name">Austin</div><div class="race-date">Oct 23–25</div>
         </div>
-        <div class="race-card upcoming" data-race="18">
-          <div class="race-flag">🇲🇽</div><div class="race-rnd">R18</div>
+        <div class="race-card upcoming" data-race="19">
+          <div class="race-flag">🇲🇽</div><div class="race-rnd">R19</div>
           <div class="race-name">Mexico</div><div class="race-date">Oct 30–Nov 1</div>
         </div>
-        <div class="race-card upcoming" data-race="19">
-          <div class="race-flag">🇧🇷</div><div class="race-rnd">R19</div>
+        <div class="race-card upcoming" data-race="20">
+          <div class="race-flag">🇧🇷</div><div class="race-rnd">R20</div>
           <div class="race-name">Brazil</div><div class="race-date">Nov 6–8</div>
         </div>
-        <div class="race-card upcoming" data-race="20">
-          <div class="race-flag">🇺🇸</div><div class="race-rnd">R20</div>
+        <div class="race-card upcoming" data-race="21">
+          <div class="race-flag">🇺🇸</div><div class="race-rnd">R21</div>
           <div class="race-name">Las Vegas</div><div class="race-date">Nov 19–21</div>
         </div>
-        <div class="race-card upcoming" data-race="21">
-          <div class="race-flag">🇶🇦</div><div class="race-rnd">R21</div>
+        <div class="race-card upcoming" data-race="22">
+          <div class="race-flag">🇶🇦</div><div class="race-rnd">R22</div>
           <div class="race-name">Qatar</div><div class="race-date">Nov 27–29</div>
         </div>
-        <div class="race-card upcoming" data-race="22">
-          <div class="race-flag">🇦🇪</div><div class="race-rnd">R22</div>
+        <div class="race-card upcoming" data-race="23">
+          <div class="race-flag">🇦🇪</div><div class="race-rnd">R23</div>
           <div class="race-name">Abu Dhabi</div><div class="race-date">Dec 4–6</div>
         </div>
       </div>
@@ -1123,9 +1127,9 @@
       <div class="chat-head">
         <div class="chat-head-left">
           <div class="chat-title">F1 AI Analyst</div>
-          <div class="chat-sub">2026 Season Intelligence · Powered by FastF1 &amp; OpenF1</div>
+          <div class="chat-sub">2026 Season Intelligence · Results and standings from Jolpica F1</div>
         </div>
-        <div class="live-pill"><div class="live-dot"></div>Live</div>
+        <div class="live-pill" id="chatPill"><div class="live-dot"></div>Live</div>
       </div>
       <div class="chat-messages" id="chatMsgs">
         <div class="msg bot">
@@ -1158,12 +1162,12 @@
     <div class="pred-wrap">
       <div class="section-eyebrow">ML-Powered Analytics</div>
       <div class="section-h">Race Predictions</div>
-      <p style="margin-top:-16px;margin-bottom:36px;color:var(--g500);font-size:13px;">Model training in progress · Data sourced from FastF1 + OpenF1 API</p>
+      <p style="margin-top:-16px;margin-bottom:36px;color:var(--g500);font-size:13px;">Trained on 2026 data · Lap timing from FastF1 · Results and standings from Jolpica F1</p>
       <div class="pred-grid">
         <div class="pred-card">
           <div class="pred-card-num">Model 01</div>
-          <div class="pred-card-title">Tire Degradation Model</div>
-          <div class="pred-card-status">Status: Live · Polynomial Regression · 8 Races Trained</div>
+          <div class="pred-card-title">Tire Model · Lap-Time Gap</div>
+          <div class="pred-card-status">Status: Live · Gradient-Boosted Trees · Trained on 9 Races</div>
 
           <div style="display:flex;flex-direction:column;gap:10px;margin:18px 0 14px;">
             <div>
@@ -1205,7 +1209,7 @@
           <button onclick="runTirePrediction()"
             style="width:100%;padding:10px;background:var(--red);border:none;border-radius:2px;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--white);cursor:pointer;transition:opacity .15s;"
             onmouseover="this.style.opacity='.82'" onmouseout="this.style.opacity='1'">
-            Predict Lap Time Delta
+            Predict Lap-Time Gap
           </button>
 
           <div id="tire-result" style="display:none;margin-top:14px;padding:14px 16px;background:var(--s2);border:1px solid var(--border);border-radius:2px;">
@@ -1216,7 +1220,7 @@
         <div class="pred-card">
           <div class="pred-card-num">Model 02</div>
           <div class="pred-card-title">Podium Prediction</div>
-          <div class="pred-card-status">Status: Live · XGBoost · 8 Races Trained</div>
+          <div class="pred-card-status">Status: Live · XGBoost · Full 2026 Season (Rounds 2–23)</div>
 
           <div style="display:flex;flex-direction:column;gap:10px;margin:18px 0 14px;">
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
@@ -1248,7 +1252,7 @@
               </div>
             </div>
             <div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--g600);margin-bottom:4px;">Constructor</div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--g600);margin-bottom:4px;">Constructor <span style="text-transform:none;letter-spacing:0;">(team form is computed from 2026 results)</span></div>
               <select id="pred-constructor"
                 style="width:100%;background:var(--s2);border:1px solid var(--border);border-radius:2px;padding:8px 10px;font-family:'Barlow Condensed',sans-serif;font-size:14px;color:var(--white);outline:none;cursor:pointer;"
                 onfocus="this.style.borderColor='var(--red)'" onblur="this.style.borderColor='var(--border)'">
@@ -1286,17 +1290,17 @@
           <div class="about-card">
             <div class="about-card-lbl">Data Pipeline</div>
             <div class="about-card-title">FastF1 Integration</div>
-            <p>All historical race data is sourced via the FastF1 Python library, providing lap times, telemetry, tire compounds, and sector splits for every race since 2018.</p>
+            <p>Lap times, tyre compounds and stint data for 2026 races come from the FastF1 Python library. The tire model predicts each lap's gap to the race's fastest lap, corrected for fuel burn, and never predicts an older tyre to be faster.</p>
           </div>
           <div class="about-card">
             <div class="about-card-lbl">ML Framework</div>
-            <div class="about-card-title">XGBoost Models</div>
-            <p>Gradient boosted decision trees power the predictive layer. Features include circuit characteristics, driver consistency scores, team performance metrics, and weather conditions.</p>
+            <div class="about-card-title">Gradient-Boosted Models</div>
+            <p>The podium model uses grid position, gap to pole, championship position and a rolling team-form score built from points in earlier rounds only. It is validated on the last five rounds of the season, never on races it trained on.</p>
           </div>
           <div class="about-card">
-            <div class="about-card-lbl">Live Data</div>
-            <div class="about-card-title">OpenF1 API</div>
-            <p>Real-time race data is streamed via the OpenF1 public API, enabling live position tracking, gap calculations, and in-race strategy updates.</p>
+            <div class="about-card-lbl">Race Data</div>
+            <div class="about-card-title">Jolpica F1 API</div>
+            <p>Results, standings and qualifying come from the Jolpica F1 API. The prediction API and the AI analyst fetch it server-side and cache it, so team form and standings stay current.</p>
           </div>
         </div>
       </div>
@@ -1366,7 +1370,7 @@ const DRIVER_PHOTOS = {
   BOT: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg/250px-Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg',
 };
 
-const SPRINT_ROUNDS = [2, 4, 5, 9, 12, 16];
+const SPRINT_ROUNDS = [2, 4, 5, 9, 12, 17];
 
 const RACE_END_DATES = {
   1:  '2026-03-08',
@@ -1383,14 +1387,15 @@ const RACE_END_DATES = {
   12: '2026-08-23',
   13: '2026-09-06',
   14: '2026-09-13',
-  15: '2026-09-27',
-  16: '2026-10-11',
-  17: '2026-10-25',
-  18: '2026-11-01',
-  19: '2026-11-08',
-  20: '2026-11-21',
-  21: '2026-11-29',
-  22: '2026-12-06',
+  15: '2026-09-26',
+  16: '2026-10-04',
+  17: '2026-10-11',
+  18: '2026-10-25',
+  19: '2026-11-01',
+  20: '2026-11-08',
+  21: '2026-11-21',
+  22: '2026-11-29',
+  23: '2026-12-06',
 };
 
 let currentRace = 1;
@@ -1591,7 +1596,10 @@ function latestCompletedRound() {
 
 function updateStandingsEyebrow(round) {
   const el = document.getElementById('standingsEyebrow');
-  if (el) el.textContent = '2026 Season · After Round ' + round;
+  const total = Object.keys(RACE_END_DATES).length;
+  if (el) el.textContent = round >= total
+    ? '2026 Season · Final Standings'
+    : '2026 Season · After Round ' + round;
 }
 
 async function buildDrivers() {
@@ -1777,22 +1785,23 @@ const CIRCUITS = [
   { round:  4, name: 'Miami Grand Prix',         circuit: 'Miami International Autodrome',   city: 'Miami, Florida', country: 'United States',  flag: '🇺🇸', date: 'May 1–3',      end: '2026-05-03', lat:  25.9581, lng:  -80.2389, sprint: true },
   { round:  5, name: 'Canadian Grand Prix',      circuit: 'Circuit Gilles Villeneuve',       city: 'Montreal',       country: 'Canada',         flag: '🇨🇦', date: 'May 22–24',    end: '2026-05-24', lat:  45.5017, lng:  -73.5224, sprint: true },
   { round:  6, name: 'Monaco Grand Prix',        circuit: 'Circuit de Monaco',               city: 'Monaco',         country: 'Monaco',         flag: '🇲🇨', date: 'Jun 5–7',      end: '2026-06-07', lat:  43.7347, lng:    7.4205 },
-  { round:  7, name: 'Spanish Grand Prix',       circuit: 'Circuit de Barcelona-Catalunya',  city: 'Barcelona',      country: 'Spain',          flag: '🇪🇸', date: 'Jun 12–14',    end: '2026-06-14', lat:  41.5700, lng:    2.2611 },
+  { round:  7, name: 'Barcelona Grand Prix',     circuit: 'Circuit de Barcelona-Catalunya',  city: 'Barcelona',      country: 'Spain',          flag: '🇪🇸', date: 'Jun 12–14',    end: '2026-06-14', lat:  41.5700, lng:    2.2611 },
   { round:  8, name: 'Austrian Grand Prix',      circuit: 'Red Bull Ring',                   city: 'Spielberg',      country: 'Austria',        flag: '🇦🇹', date: 'Jun 26–28',    end: '2026-06-28', lat:  47.2197, lng:   14.7647 },
   { round:  9, name: 'British Grand Prix',       circuit: 'Silverstone Circuit',             city: 'Silverstone',    country: 'Great Britain',  flag: '🇬🇧', date: 'Jul 3–5',      end: '2026-07-05', lat:  52.0786, lng:   -1.0169, sprint: true },
   { round: 10, name: 'Belgian Grand Prix',       circuit: 'Circuit de Spa-Francorchamps',    city: 'Spa',            country: 'Belgium',        flag: '🇧🇪', date: 'Jul 17–19',    end: '2026-07-19', lat:  50.4372, lng:    5.9714 },
   { round: 11, name: 'Hungarian Grand Prix',     circuit: 'Hungaroring',                     city: 'Budapest',       country: 'Hungary',        flag: '🇭🇺', date: 'Jul 24–26',    end: '2026-07-26', lat:  47.5789, lng:   19.2486 },
   { round: 12, name: 'Dutch Grand Prix',         circuit: 'Circuit Zandvoort',               city: 'Zandvoort',      country: 'Netherlands',    flag: '🇳🇱', date: 'Aug 21–23',    end: '2026-08-23', lat:  52.3888, lng:    4.5409, sprint: true },
   { round: 13, name: 'Italian Grand Prix',       circuit: 'Autodromo Nazionale Monza',       city: 'Monza',          country: 'Italy',          flag: '🇮🇹', date: 'Sep 4–6',      end: '2026-09-06', lat:  45.6156, lng:    9.2811 },
-  { round: 14, name: 'Madrid Grand Prix',        circuit: 'IFEMA Madrid Circuit',            city: 'Madrid',         country: 'Spain',          flag: '🇪🇸', date: 'Sep 11–13',    end: '2026-09-13', lat:  40.4964, lng:   -3.6022, isNew: true },
-  { round: 15, name: 'Azerbaijan Grand Prix',    circuit: 'Baku City Circuit',               city: 'Baku',           country: 'Azerbaijan',     flag: '🇦🇿', date: 'Sep 25–27',    end: '2026-09-27', lat:  40.3725, lng:   49.8533 },
-  { round: 16, name: 'Singapore Grand Prix',     circuit: 'Marina Bay Street Circuit',       city: 'Singapore',      country: 'Singapore',      flag: '🇸🇬', date: 'Oct 9–11',     end: '2026-10-11', lat:   1.2914, lng:  103.8639, sprint: true },
-  { round: 17, name: 'United States Grand Prix', circuit: 'Circuit of the Americas',         city: 'Austin, Texas',  country: 'United States',  flag: '🇺🇸', date: 'Oct 23–25',    end: '2026-10-25', lat:  30.1328, lng:  -97.6411 },
-  { round: 18, name: 'Mexico City Grand Prix',   circuit: 'Autodromo Hermanos Rodriguez',    city: 'Mexico City',    country: 'Mexico',         flag: '🇲🇽', date: 'Oct 30–Nov 1', end: '2026-11-01', lat:  19.4042, lng:  -99.0907 },
-  { round: 19, name: 'Sao Paulo Grand Prix',     circuit: 'Autodromo Jose Carlos Pace',      city: 'Sao Paulo',      country: 'Brazil',         flag: '🇧🇷', date: 'Nov 6–8',      end: '2026-11-08', lat: -23.7036, lng:  -46.6997 },
-  { round: 20, name: 'Las Vegas Grand Prix',     circuit: 'Las Vegas Strip Circuit',         city: 'Las Vegas',      country: 'United States',  flag: '🇺🇸', date: 'Nov 19–21',    end: '2026-11-21', lat:  36.1147, lng: -115.1728 },
-  { round: 21, name: 'Qatar Grand Prix',         circuit: 'Lusail International Circuit',    city: 'Lusail',         country: 'Qatar',          flag: '🇶🇦', date: 'Nov 27–29',    end: '2026-11-29', lat:  25.4900, lng:   51.4542 },
-  { round: 22, name: 'Abu Dhabi Grand Prix',     circuit: 'Yas Marina Circuit',              city: 'Abu Dhabi',      country: 'UAE',            flag: '🇦🇪', date: 'Dec 4–6',      end: '2026-12-06', lat:  24.4672, lng:   54.6031 },
+  { round: 14, name: 'Spanish Grand Prix',       circuit: 'IFEMA Madrid Circuit',            city: 'Madrid',         country: 'Spain',          flag: '🇪🇸', date: 'Sep 11–13',    end: '2026-09-13', lat:  40.4964, lng:   -3.6022, isNew: true },
+  { round: 15, name: 'Azerbaijan Grand Prix',    circuit: 'Baku City Circuit',               city: 'Baku',           country: 'Azerbaijan',     flag: '🇦🇿', date: 'Sep 24–26',    end: '2026-09-26', lat:  40.3725, lng:   49.8533 },
+  { round: 16, name: 'Bahrain Grand Prix in Malaysia', circuit: 'Sepang International Circuit', city: 'Kuala Lumpur', country: 'Malaysia', flag: '🇲🇾', date: 'Oct 2–4',      end: '2026-10-04', lat:   2.7608, lng:  101.7380 },
+  { round: 17, name: 'Singapore Grand Prix',     circuit: 'Marina Bay Street Circuit',       city: 'Singapore',      country: 'Singapore',      flag: '🇸🇬', date: 'Oct 9–11',     end: '2026-10-11', lat:   1.2914, lng:  103.8639, sprint: true },
+  { round: 18, name: 'United States Grand Prix', circuit: 'Circuit of the Americas',         city: 'Austin, Texas',  country: 'United States',  flag: '🇺🇸', date: 'Oct 23–25',    end: '2026-10-25', lat:  30.1328, lng:  -97.6411 },
+  { round: 19, name: 'Mexico City Grand Prix',   circuit: 'Autodromo Hermanos Rodriguez',    city: 'Mexico City',    country: 'Mexico',         flag: '🇲🇽', date: 'Oct 30–Nov 1', end: '2026-11-01', lat:  19.4042, lng:  -99.0907 },
+  { round: 20, name: 'Sao Paulo Grand Prix',     circuit: 'Autodromo Jose Carlos Pace',      city: 'Sao Paulo',      country: 'Brazil',         flag: '🇧🇷', date: 'Nov 6–8',      end: '2026-11-08', lat: -23.7036, lng:  -46.6997 },
+  { round: 21, name: 'Las Vegas Grand Prix',     circuit: 'Las Vegas Strip Circuit',         city: 'Las Vegas',      country: 'United States',  flag: '🇺🇸', date: 'Nov 19–21',    end: '2026-11-21', lat:  36.1147, lng: -115.1728 },
+  { round: 22, name: 'Qatar Grand Prix',         circuit: 'Lusail International Circuit',    city: 'Lusail',         country: 'Qatar',          flag: '🇶🇦', date: 'Nov 27–29',    end: '2026-11-29', lat:  25.4900, lng:   51.4542 },
+  { round: 23, name: 'Abu Dhabi Grand Prix',     circuit: 'Yas Marina Circuit',              city: 'Abu Dhabi',      country: 'UAE',            flag: '🇦🇪', date: 'Dec 4–6',      end: '2026-12-06', lat:  24.4672, lng:   54.6031 },
 ];
 
 let f1Map = null;
@@ -1999,10 +2008,21 @@ function updateHero() {
       : `Next: ${next.name}`;
   } else {
     nextPill.style.display = 'none';
+    applySeasonComplete();
   }
 
   document.getElementById('heroProgressCount').textContent = `${n} / ${total}`;
   document.getElementById('heroProgressFill').style.width  = (n / total * 100).toFixed(1) + '%';
+}
+
+/* Season over: drop "live" and "next race" wording */
+function applySeasonComplete() {
+  const badge = document.getElementById('mapBadge');
+  if (badge) badge.textContent = '2026 Calendar · Season Complete';
+  const legendNext = document.getElementById('legendNext');
+  if (legendNext) legendNext.style.display = 'none';
+  const chatPill = document.getElementById('chatPill');
+  if (chatPill) chatPill.textContent = 'Final 2026 Data';
 }
 
 function startHeroCountdown() {
@@ -2016,7 +2036,13 @@ function startHeroCountdown() {
     const today = new Date(now); today.setHours(0, 0, 0, 0);
     const next  = CIRCUITS.find(c => circuitEndDate(c) >= today);
 
-    if (!next) { el.style.display = 'none'; return; }
+    if (!next) {
+      el.innerHTML = `
+        <span class="countdown-label">2026 Season Complete</span>
+        <div class="countdown-weekend">Final standings · ${CIRCUITS.length} rounds</div>`;
+      clearInterval(timer);
+      return;
+    }
 
     // Weekend runs from (end - 2 days) through end of end day
     const endDay  = circuitEndDate(next);
@@ -2047,8 +2073,8 @@ function startHeroCountdown() {
       </div>`;
   };
 
+  const timer = setInterval(tick, 1000);
   tick();
-  setInterval(tick, 1000);
 }
 
 function shareRace() {
@@ -2114,13 +2140,21 @@ async function runPrediction() {
     const res  = await fetch(url);
     const data = await res.json();
 
+    if (!res.ok || data.error) {
+      textEl.textContent = 'Error: ' + (data.error || res.status);
+      probEl.textContent = '';
+      resultEl.style.borderColor = 'var(--border)';
+      return;
+    }
+
     const pct     = Math.round(data.probability * 100);
     const podium  = data.podium === 1;
     const color   = podium ? '#4ade80' : '#E8002D';
     const verdict = podium ? '✓ Podium Predicted' : '✗ No Podium Predicted';
 
     textEl.innerHTML = `<span style="color:${color};">${verdict}</span> &nbsp;·&nbsp; ${driver}`;
-    probEl.textContent = `Podium probability: ${pct}%`;
+    probEl.textContent = `Podium probability: ${pct}%` +
+      (data.team_form !== undefined ? ` · Team form: ${Math.round(data.team_form * 100)}% of recent points` : '');
     resultEl.style.borderColor = color;
   } catch (err) {
     textEl.textContent = 'Error — API may be waking up (free tier). Try again in 30s.';
@@ -2175,7 +2209,7 @@ async function runTirePrediction() {
       return;
     }
 
-    textEl.innerHTML = `<span style="color:var(--red);">+${data.predicted_delta_seconds}s</span> off fastest lap`;
+    textEl.innerHTML = `<span style="color:var(--red);">+${data.predicted_delta_seconds}s</span> predicted lap-time gap to the race's fastest lap (fuel-corrected)`;
     subEl.textContent = `${compound} · Lap ${tyreLife} of stint ${stint} · ${race}`;
     resultEl.style.borderColor = 'var(--border-hi)';
   } catch (err) {
