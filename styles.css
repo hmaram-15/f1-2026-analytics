@@ -161,10 +161,17 @@ select, input[type="text"], input[type="number"] { background: var(--lift); bord
 footer { border-top: 1px solid var(--line); padding: 28px var(--gutter) 44px; font-size: var(--t-s); color: var(--grey); display: grid; gap: 10px; }
 footer p { max-width: 100ch; }
 
-@media (max-width: 860px) {
-  .season-head, #race, .model-note, .tyre, #ask { grid-template-columns: minmax(0, 1fr); }
-  #season { padding-top: 24px; }
+/* Keep podium names on one line when the table is narrow */
+@media (max-width: 1200px) {
+  .result tr:nth-child(-n+3) td:nth-child(2) { font-size: 1.0625rem; font-stretch: 100%; }
+}
+@media (max-width: 1000px) {
+  #race { grid-template-columns: minmax(0, 1fr); }
   #race aside { position: static; }
+}
+@media (max-width: 860px) {
+  .season-head, .model-note, .tyre, #ask { grid-template-columns: minmax(0, 1fr); }
+  #season { padding-top: 24px; }
   .chart-scroll { margin-right: calc(var(--gutter) * -1); }
   .chart th, .chart td { height: 26px; }
   #predict, #ask { padding-top: 60px; padding-bottom: 68px; }
@@ -176,10 +183,13 @@ footer p { max-width: 100ch; }
   .wide { display: none; }
   .race-title { gap: 16px; }
   .race-title img { width: 84px; height: 108px; }
-  .result td, .result th { padding-right: 8px; }
+  .result { font-size: .875rem; }
+  .result td, .result th { padding-right: 6px; }
+  .result td:first-child { width: 2em; }
+  .result tr:nth-child(-n+3) td:nth-child(2) { font-size: 1rem; }
+  .key { margin-right: 6px; }
   .race-tools > button, #starters button { min-height: 40px; }
   .standings li { padding: 6px 0; }
   .trace p { min-height: 4.3em; }
-  .result tr:nth-child(-n+3) td:nth-child(2) { font-size: 1.0625rem; font-stretch: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
