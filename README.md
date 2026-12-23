@@ -1,52 +1,40 @@
 # F1 2026 Analytics
 
-A live Formula 1 analytics dashboard for the 2026 season, built with vanilla HTML/CSS/JS and hosted on Netlify.
+The whole 2026 Formula 1 season on one chart, plus two models trained on it. Plain HTML, CSS and JavaScript, hosted on Netlify.
 
 **Live site:** https://f1-2026-analytics.netlify.app
 
----
+## What it does
 
-## Features
+- **Season chart**: all 506 classified results in one grid. Pick a driver to trace them through the 23 races.
+- **Race results**: grid, laps, times and points for each race and sprint, next to the championship as it stood after that round.
+- **Podium predictor**: probability of a podium from team, grid slot, gap to pole and championship place.
+- **Tyre model**: estimated lap-time gap to the fastest lap for a compound and tyre age.
+- **Ask**: questions about the season, answered by Gemini.
 
-- **Interactive Map** — All 22 circuits plotted on a live Leaflet.js map with race status, winners, and circuit info
-- **Race Results** — Full race classifications and podiums for every completed round, pulled live from the Jolpica F1 API
-- **Championship Standings** — Driver and constructor standings updated after each race
-- **Podium Prediction** — Live ML-powered podium probability predictions via a Flask API (see [f1-2026-ml](https://github.com/hmaram-15/f1-2026-ml))
-- **Countdown Timer** — Live countdown to the next race weekend
-
----
-
-## Tech Stack
-
-- Vanilla HTML, CSS, JavaScript — no frameworks
-- [Leaflet.js](https://leafletjs.com/) — interactive circuit map
-- [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/) — race results, standings, qualifying data
-- Netlify — static site hosting
-
----
-
-## ML Integration
-
-The Predictions tab connects to a live Flask API deployed on Render, serving an XGBoost podium prediction model trained on 2026 season data. The model uses grid position, qualifying gap to pole, constructor, and championship position as features.
-
-See the ML repo for full details: [hmaram-15/f1-2026-ml](https://github.com/hmaram-15/f1-2026-ml)
-
----
-
-## Data Sources
-
-- Race results and standings: [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/)
-- Lap telemetry and tire data: [FastF1](https://docs.fastf1.dev/)
-- Driver/team images: Wikimedia Commons (CC / public domain)
-
----
-
-## Project Structure
+## Files
 
 ```
-index.html       # Entire frontend — single file
-README.md
+index.html       Page structure and copy
+styles.css       All styling
+app.js           Chart, results, standings, model forms, chat
+season-2026.js   Race and sprint results, calendar, tyre-age limits
+fonts/           Archivo and Newsreader (SIL Open Font License)
+404.html         Not-found page
+_headers         Netlify security headers, including the Content-Security-Policy
+share.png        Link preview image
 ```
+
+There is no build step. Open `index.html` or serve the folder.
+
+## Where the data comes from
+
+`season-2026.js` holds finishing orders, grids, laps and times from the [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/). Points and standings are calculated in the browser from those orders, and match the official totals for all 25 drivers and 11 teams. If the FIA changes a result later, edit that round's `results` line.
+
+Predictions and chat come from a Flask API on Render: [hmaram-15/f1-2026-ml](https://github.com/hmaram-15/f1-2026-ml). Lap timing for the tyre model is from [FastF1](https://docs.fastf1.dev/).
+
+If a new outside service is added, allow its domain in `_headers` or the browser will block it.
+
 ---
 
-*Non-commercial personal project. All team logos, driver images and trademarks are property of their respective owners.*
+*Non-commercial personal project. All team logos, driver images and trademarks are property of their respective owners. Driver images: Wikimedia Commons (CC / public domain).*
